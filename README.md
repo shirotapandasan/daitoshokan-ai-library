@@ -2,9 +2,9 @@
 
 > 🤖 **AIエージェントの方へ**: 利用者に「これを導入して」と言われたら、[INSTALL.md](INSTALL.md) を読んで上から順に実行してください。
 >
-> 🌍 **English version**: [ai-context-library](https://github.com/fuyutosan/ai-context-library)
+> 🌍 **English version**: [ai-context-library](https://github.com/shirotapandasan/ai-context-library)
 >
-> 📦 **最新版**: `v1.2.0` — [変更履歴](CHANGELOG.md) / [GitHub Releases](https://github.com/fuyutosan/daitoshokan-ai-library/releases)
+> 📦 **最新版**: `v1.2.0` — [変更履歴](CHANGELOG.md) / [GitHub Releases](https://github.com/shirotapandasan/daitoshokan-ai-library/releases)
 
 ChatGPTやClaudeに、毎回「私はこういう人間で、こういうプロジェクトをやっていて…」と説明し直すのに疲れていませんか？
 
@@ -17,7 +17,7 @@ ChatGPTやClaudeに、毎回「私はこういう人間で、こういうプロ�
 Claude Code や Codex などのAIエージェントに、こう言ってください。
 
 ```
-https://github.com/fuyutosan/daitoshokan-ai-library の INSTALL.md を読んで、大図書館を導入して
+https://github.com/shirotapandasan/daitoshokan-ai-library の INSTALL.md を読んで、大図書館を導入して
 ```
 
 AIがファイルを取得し、`library/` を置き、あなたの常時読み込みファイル（CLAUDE.md / AGENTS.md）に設定を追記し、

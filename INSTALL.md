@@ -36,7 +36,7 @@
 次のどちらかで、このリポジトリの中身を一時フォルダに取得します。
 
 ```
-git clone https://github.com/fuyutosan/daitoshokan-ai-library.git
+git clone https://github.com/shirotapandasan/daitoshokan-ai-library.git
 ```
 
 `git` が使えない場合は、以下のファイルを raw から1つずつ取得してください（`main` ブランチ）。
@@ -57,7 +57,7 @@ commands/log.md
 commands/tidy.md
 ```
 
-raw の URL は `https://raw.githubusercontent.com/fuyutosan/daitoshokan-ai-library/main/<パス>` です。
+raw の URL は `https://raw.githubusercontent.com/shirotapandasan/daitoshokan-ai-library/main/<パス>` です。
 
 ## 手順2：library/ を作業フォルダに置く
 

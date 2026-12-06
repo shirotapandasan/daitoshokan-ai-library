@@ -54,7 +54,7 @@
 - テスト複製をROOT.parent配下のUUID付きフォルダ方式に変更（tempfile非依存）。16件→36件
 - Markdown表示判定・UTF-8強制・電話番号形式の回帰テストを追加。56件→62件
 
-[Unreleased]: https://github.com/fuyutosan/daitoshokan-ai-library/compare/v1.2.0...HEAD
-[1.2.0]: https://github.com/fuyutosan/daitoshokan-ai-library/releases/tag/v1.2.0
-[1.1.0]: https://github.com/fuyutosan/daitoshokan-ai-library/releases/tag/v1.1.0
-[1.0.0]: https://github.com/fuyutosan/daitoshokan-ai-library/releases/tag/v1.0.0
+[Unreleased]: https://github.com/shirotapandasan/daitoshokan-ai-library/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/shirotapandasan/daitoshokan-ai-library/releases/tag/v1.2.0
+[1.1.0]: https://github.com/shirotapandasan/daitoshokan-ai-library/releases/tag/v1.1.0
+[1.0.0]: https://github.com/shirotapandasan/daitoshokan-ai-library/releases/tag/v1.0.0
