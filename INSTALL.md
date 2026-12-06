@@ -39,7 +39,7 @@
 git clone https://github.com/fuyutosan/daitoshokan-ai-library.git
 ```
 
-`git` が使えない場合は、以下のファイルを raw から individually 取得してください（`main` ブランチ）。
+`git` が使えない場合は、以下のファイルを raw から1つずつ取得してください（`main` ブランチ）。
 
 ```
 library/目録.md
